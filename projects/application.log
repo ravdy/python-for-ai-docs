@@ -1,0 +1,5 @@
+INFO ready
+ERROR timeout
+WARNING retry
+ERROR timeout
+INFO previous ERROR cleared

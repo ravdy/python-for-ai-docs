@@ -1,0 +1,9 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+practice.py
+practice.txt
+result.json
+local-lock.txt
+.DS_Store
