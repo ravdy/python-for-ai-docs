@@ -1,6 +1,6 @@
 # Python for AI • From server alerts to an operations assistant
 
-**Valaxy Technologies** · Beginner · 13 modules · 68 hands-on labs · 9 hours of planned video
+**Valaxy Technologies** · Beginner · 13 modules · 68 hands-on labs · 3h 1m 39s of course video
 
 A checkout service times out. Five log lines arrive, two describe the same error and one mentions an error that already cleared. Can you isolate the evidence, find a relevant runbook and suggest a next check without claiming to know the cause?
 
@@ -42,23 +42,25 @@ Cloud, DevOps, support and system administration experience helps you recognize 
 
 ## Study map
 
-Video times are planning estimates. Allow an extra 5–15 minutes per exercise and more time for the projects.
+The recorded video runtime is approximately **3h 1m 39s** (71 videos, including the introduction, resource orientation and concluding bonus lecture; excluding the separate 1m 29s promo). The table below lists measured video durations, rounded to the nearest second. Allow an extra 5–15 minutes per exercise and more time for the projects.
 
 | Module | Workshop | Lectures | Video |
 |---:|---|---:|---:|
-| 1 | [Orientation](module-01/README.md) | 1–3 | 20 min |
-| 2 | [Development environment](module-02/README.md) | 4–7 | 30 min |
-| 3 | [Python fundamentals](module-03/README.md) | 8–13 | 45 min |
-| 4 | [Data structures](module-04/README.md) | 14–19 | 45 min |
-| 5 | [Decisions and loops](module-05/README.md) | 20–24 | 40 min |
-| 6 | [Functions and modules](module-06/README.md) | 25–30 | 45 min |
-| 7 | [Files and configuration](module-07/README.md) | 31–36 | 50 min |
-| 8 | [HTTP and API integration](module-08/README.md) | 37–42 | 50 min |
-| 9 | [Reliable Python](module-09/README.md) | 43–47 | 35 min |
-| 10 | [Generative AI in Python](module-10/README.md) | 48–54 | 60 min |
-| 11 | [Retrieval and RAG](module-11/README.md) | 55–59 | 40 min |
-| 12 | [AI tools and agents](module-12/README.md) | 60–63 | 35 min |
-| 13 | [OpsAI capstone](module-13/README.md) | 64–68 | 45 min |
+| Start here | Course introduction and resources | 2 videos | 3m 16s |
+| 1 | [Orientation](module-01/README.md) | 1–3 | 14m 09s |
+| 2 | [Development environment](module-02/README.md) | 4–7 | 15m 15s |
+| 3 | [Python fundamentals](module-03/README.md) | 8–13 | 14m 41s |
+| 4 | [Data structures](module-04/README.md) | 14–19 | 13m 46s |
+| 5 | [Decisions and loops](module-05/README.md) | 20–24 | 12m 02s |
+| 6 | [Functions and modules](module-06/README.md) | 25–30 | 14m 04s |
+| 7 | [Files and configuration](module-07/README.md) | 31–36 | 14m 22s |
+| 8 | [HTTP and API integration](module-08/README.md) | 37–42 | 14m 20s |
+| 9 | [Reliable Python](module-09/README.md) | 43–47 | 12m 00s |
+| 10 | [Generative AI in Python](module-10/README.md) | 48–54 | 17m 06s |
+| 11 | [Retrieval and RAG](module-11/README.md) | 55–59 | 12m 18s |
+| 12 | [AI tools and agents](module-12/README.md) | 60–63 | 9m 38s |
+| 13 | [OpsAI capstone](module-13/README.md) | 64–68 | 13m 40s |
+| Closing | Congratulations and next steps (bonus lecture) | 69 | 1m 02s |
 
 ## How to practise
 
